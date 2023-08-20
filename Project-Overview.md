@@ -37,3 +37,7 @@ The device driver and the MQTT client will be in the same repo.
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
 
+# References
+
+- [Adding Project Schedule](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Creating-and-organising-your-final-project-on-GitHub)
+
