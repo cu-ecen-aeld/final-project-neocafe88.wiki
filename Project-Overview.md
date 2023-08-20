@@ -1,6 +1,6 @@
 # Overview
 The goal of the project is to implement a basic flow of IoT devices: sensing the environment and reporting the sensor data to the cloud server (one way flow). The project will build an IoT device which measures the temperature and sends it to AWS IoT. 
-
+![component diagram](https://github.com/cu-ecen-aeld/final-project-neocafe88/blob/main/project_diagram_1.png)
 
 # Target Build System
 The project will use Buildroot.
