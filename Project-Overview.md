@@ -18,7 +18,7 @@ Not planned
 
 # Previously Discussed Content
 
-The 'aesdchar' component will be referenced to build the temperature sensor driver. Also, the aesdsocket server will be referenced to build the MQTT client.
+The project will reference the previous Buildroot for QEMU setup with the aesdchar device driver and the aesdsocket server. The 'aesdchar' component will be referenced to build the temperature sensor driver. Also, the aesdsocket server will be referenced to build the MQTT client.
 
 # New Content
 
