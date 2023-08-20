@@ -40,5 +40,7 @@ The device driver and the MQTT client will be in the same repo.
 
 # References
 
-- [Adding Project Schedule](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Creating-and-organising-your-final-project-on-GitHub)
+- [How to add Project Schedule](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Creating-and-organising-your-final-project-on-GitHub)
+- [Setting up Buildroot for Hardware Builds](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
+- [Hardward Support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki)
 
