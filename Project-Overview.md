@@ -1,14 +1,13 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+The goal of the project is to implement a basic flow of IoT devices: sensing the environment and reporting the sensor data to the cloud server (one way flow). The project will build an IoT device which measures the temperature and sends it to AWS IoT. 
 
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+The project will use Buildroot.
 
 # Hardware Platform
+The target system is BeagleBone Black.
+
 TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
