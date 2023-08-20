@@ -36,7 +36,7 @@ The device driver and the MQTT client will be in the same repo.
 
 # Schedule Page
 
-[Project schedule page](https://github.com/users/neocafe88/projects/7/views/1?groupedBy%5BcolumnId%5D=54457021)
+Go to [Project Schedule page](https://github.com/users/neocafe88/projects/7/views/1?groupedBy%5BcolumnId%5D=54457021)
 
 # References
 
