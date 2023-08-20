@@ -35,7 +35,8 @@ Buildroot or Yocto Repository will be hosted at [Final Project Repo](https://git
 The device driver and the MQTT client will be in the same repo.
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
+[Project schedule page](https://github.com/users/neocafe88/projects/7/views/1?groupedBy%5BcolumnId%5D=54457021_
 
 # References
 
