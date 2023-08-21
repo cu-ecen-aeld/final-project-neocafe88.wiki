@@ -44,4 +44,5 @@ Go to [Project Schedule page](https://github.com/users/neocafe88/projects/7/view
 - [Setting up Buildroot for Hardware Builds](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
 - [Hardward Support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki)
 - [Connecting a device to AWS IoT Core](https://docs.aws.amazon.com/iot/latest/developerguide/sdk-tutorials.html)
+- [Getting started with AWS IoT Core](https://docs.aws.amazon.com/iot/latest/developerguide/iot-gs.html)
 
