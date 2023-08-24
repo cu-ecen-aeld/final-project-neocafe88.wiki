@@ -1,5 +1,5 @@
-- Add 'C++ Support' through menuconfig
+- Add **C++ Support** through <code>$make menuconfig</code>, then build clean.
 - Use 'glibc' for c library. uClibc doesn't have '<sys/auxv.h>' which is required by the SDK's crypto module.
-- In *.mk use a has than 'master' for *_VERSION. In some reason, the submodules are not downloaded if 'master' is used.
+- In *.mk use a hash than 'master' for *_VERSION. In some reason, the submodules are not downloaded if 'master' is used.
 - In *.mk set <package>_GIT_SUBMODULES = YES
 - When the c library is changed or C++ support is added, do clean build: $make clean && $make
