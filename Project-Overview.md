@@ -14,7 +14,7 @@ The target system is BeagleBone Black purchased personally.
 
 # Open Source Projects Used
 
-Not planned
+- AWS IoT Device SDK for CPP V.2 (https://github.com/aws/aws-iot-device-sdk-cpp-v2.git)
 
 # Previously Discussed Content
 
@@ -30,9 +30,9 @@ Reading from a temperature sensor was covered in the course on sensors but using
 
 # Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at [Final Project Repo](https://github.com/cu-ecen-aeld/final-project-neocafe88.git)
-The QMTT client will be hosted at [MQTT Client Repo](https://github.com/neocafe88/temp-sensor.git)
-The temperature sensor driver will be in the same repo.
+- Buildroot or Yocto Repository will be hosted at [Final Project Repo](https://github.com/cu-ecen-aeld/final-project-neocafe88.git)
+- The QMTT client will be hosted at [MQTT Client Repo](https://github.com/neocafe88/temp-sensor.git)
+- The temperature sensor driver will be in the same repo.
 
 # Schedule Page
 
