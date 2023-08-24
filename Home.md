@@ -5,5 +5,5 @@ Welcome to the final-project-neocafe88 wiki!
 
 ### Notes:
 
-- [[AWS IoT Device SDK for CPP V.2 Installation by Buildroot]]
+- [[AWS IoT Device SDK for CPP V.2 Installation in Buildroot]]
 
