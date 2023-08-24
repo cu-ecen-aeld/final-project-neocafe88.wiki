@@ -3,7 +3,7 @@
 The goal of the project is to implement a basic flow of the IoT devices for sensing: sensing the environment and reporting the sensor data to the cloud server (one-way flow), utilizing what we've learned from the course. An embedded system in Linux will be built using Buildroot with the software components of a temperature sensor driver and a MQTT client which sends the temperature data to AWS IoT Core at a regular interval. The hardware target is Beaglebone Black with a small temperature sensor circuit connected.
 
 The following components are included in the embedded system:
-- *AWS IoT Device SDK for CPP v.2*: required to build MQTT client
+- **AWS IoT Device SDK for CPP v.2**: required to build MQTT client
 - A device driver for temperature sensor: reads temperature from the sensor circuit upon a request
 - A MQTT Client: reads temperature from the device driver and publish them to AWS IoT Core
 
