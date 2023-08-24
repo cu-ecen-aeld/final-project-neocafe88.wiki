@@ -14,7 +14,7 @@ The target system is BeagleBone Black purchased personally.
 
 # Open Source Projects Used
 
-- AWS IoT Device SDK for CPP V.2 (https://github.com/aws/aws-iot-device-sdk-cpp-v2.git)
+- AWS IoT Device SDK for CPP V.2 (https://github.com/aws/aws-iot-device-sdk-cpp-v2.git): The SDK is required to build a MQTT client to publish to AWS IoT Core
 
 # Previously Discussed Content
 
