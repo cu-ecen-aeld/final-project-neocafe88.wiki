@@ -35,9 +35,9 @@ Reading from a temperature sensor was covered in the course on sensors but using
 
 # Source Code Organization
 
-- Buildroot or Yocto Repository will be hosted at [Final Project Repo](https://github.com/cu-ecen-aeld/final-project-neocafe88.git)
-- The QMTT client will be hosted at [MQTT Client Repo](https://github.com/neocafe88/temp-sensor.git)
-- The temperature sensor driver will be in the same repo.
+- Buildroot repository is hosted at [Final Project Repo](https://github.com/cu-ecen-aeld/final-project-neocafe88.git)
+- The QMTT client ('temp-sensor') is hosted at [MQTT Client Repo](https://github.com/neocafe88/temp-sensor.git)
+- The temperature sensor driver ('temp-driver', a Test Mock) is hosted at [Temp Driver](https://github.com/neocafe88/temp-driver.git)
 
 # Schedule Page
 
