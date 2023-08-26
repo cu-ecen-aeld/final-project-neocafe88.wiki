@@ -1,10 +1,5 @@
 # Overview
 
-
-# Video Outline
-
-<video>
-
 This page provide's an overview of <studentname's> contribution to the AESD Final Project
 
 # Video Outline
