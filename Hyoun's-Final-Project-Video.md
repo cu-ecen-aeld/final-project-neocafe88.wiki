@@ -6,7 +6,7 @@ This page provides the summary of my project.
 
 This video explains the hardware setup and the software components briefly:
 
-[Video](https://youtu.be/w34WBCdckq8)
+https://youtu.be/w34WBCdckq8
 
 The board and the sensor circuit is shown below:
 
