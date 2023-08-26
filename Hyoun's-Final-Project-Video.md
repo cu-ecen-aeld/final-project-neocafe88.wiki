@@ -6,7 +6,7 @@ This page provides the summary of my project.
 
 This video explains the hardware setup and the software components briefly:
 
-![IMG_7975](https://github.com/cu-ecen-aeld/final-project-neocafe88/assets/240433/fe3ace2b-9d23-473c-bef6-098c52ca1404)
+[Video](https://youtu.be/w34WBCdckq8)
 
 The board and the sensor circuit is shown below:
 
