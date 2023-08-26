@@ -5,7 +5,7 @@ The goal of the project is to implement a basic flow of the IoT devices for sens
 The following components are included in the embedded system:
 - **AWS IoT Device SDK for CPP v.2**: required to build MQTT client
 - **A device driver for temperature sensor**: reads temperature from the pseudo sensor (a test mock to be used before the circuit is ready)
-- **A MQTT Client**: reads temperature from the device driver and publish them to AWS IoT Core. In actual deployment on board, the device driver is provided)
+- **A MQTT Client**: reads temperature from the device driver and publish them to AWS IoT Core. In actual deployment on the board, the device driver is provided)
 
 <img src="https://github.com/cu-ecen-aeld/final-project-neocafe88/blob/main/project_diagram_1.png" alt="components" width="400"/>
 
