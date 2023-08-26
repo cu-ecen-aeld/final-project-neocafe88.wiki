@@ -14,11 +14,11 @@ The board and the sensor circuit is shown below:
 
 # Challenges
 
-The most difficult challenge when implementing this project were:
+The most difficult challenges when implementing this project were:
 
 - **Installation of AWS IoT Device SDK in Buildroot**: It was a C++ CMake package which I hadn't dealt before. I had to learn about CMake itself and had to resolve many issues with Buildroot. Basically, I had to change C library, add C++ support and had to do a clean build.
-- ** Building Buildroot for Beaglebone **: I've faced many issues. For example, the toolchain downloaded from the ARM developer site had a directory structure which doesn't match with the expectation from Buildroot. The linux patch provided by the board caused an error so went without it. 
-- ** Enabling Analog Input ports in Beaglebone Black **: The device tree provisioned in the kernel source didn't have the analog inputs enabled. I had to manually edit the `dts` file.
+- **Building Buildroot for Beaglebone**: I've faced many issues. For example, the toolchain downloaded from the ARM developer site had a directory structure which doesn't match with the expectation from Buildroot. The linux patch provided by the board caused an error so went without it. 
+- **Enabling Analog Input ports in Beaglebone Black**: The device tree provisioned in the kernel source didn't have the analog inputs enabled. I had to manually edit the `dts` file.
 
 # Lessons Learned
 
